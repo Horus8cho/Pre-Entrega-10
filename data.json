@@ -1,0 +1,7 @@
+[
+  { "id": 1, "nombre": "Poción de vida", "precio": 50 },
+  { "id": 2, "nombre": "Mapa del reino", "precio": 120 },
+  { "id": 3, "nombre": "Amuleto lunar", "precio": 300 },
+  { "id": 4, "nombre": "Cristal de luna", "precio": 180 },
+  { "id": 5, "nombre": "Pergamino antiguo", "precio": 75 }
+]

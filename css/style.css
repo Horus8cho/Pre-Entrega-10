@@ -1,0 +1,50 @@
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(ellipse at top, #23534e, #102a2b 65%);
+    color: #263c37;
+    font: 16px/1.45 system-ui, sans-serif;
+}
+main { width: min(760px, 92%); margin: auto; padding: 36px 0; }
+header { text-align: center; color: #fff4da; margin-bottom: 26px; }
+header span { font-size: 12px; letter-spacing: 3px; color: #f8cd80; }
+h1, h2, h3 { font-family: Georgia, serif; margin: 0; }
+h1 { font-size: clamp(32px, 6vw, 50px); margin: 6px 0; }
+h2 { font-size: 25px; }
+h3 { font-size: 20px; overflow-wrap: anywhere; }
+p { margin: 0; }
+section {
+    background: #fff8e8;
+    border: 2px solid #dbbc81;
+    border-radius: 14px;
+    padding: 22px;
+    margin-bottom: 18px;
+    box-shadow: 0 8px 24px #091c233d;
+}
+form { display: grid; grid-template-columns: 2fr 1fr auto; align-items: end; gap: 14px; margin-top: 12px; }
+label, strong { font-size: 14px; font-weight: 650; }
+input, button { font: inherit; border-radius: 7px; padding: 11px 14px; }
+input { width: 100%; margin-top: 5px; font-size: 16px; border: 1px solid #bdb59e; background: #fffef9; }
+button { background: #176052; color: white; border: 1px solid transparent; cursor: pointer; font-weight: 600; }
+button:hover { background: #103f36; }
+:focus-visible { outline: 3px solid #b27822; outline-offset: 2px; }
+#mensaje { margin-top: 12px; color: #215e51; font-size: 14px; overflow-wrap: anywhere; }
+.encabezado, li { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.encabezado { flex-wrap: wrap; margin-bottom: 10px; }
+strong { background: #fae5b3; color: #684308; padding: 6px 12px; border-radius: 20px; }
+ul { list-style: none; margin: 8px 0 0; padding: 0; }
+li { padding: 14px 0; border-bottom: 1px solid #ded3b9; }
+li:last-child { border: none; padding-bottom: 0; }
+li p { color: #815613; font-size: 14px; }
+li button { color: #923e34; border-color: #cd9e8e; background: transparent; font-size: 14px; padding: 8px 12px; }
+li button:hover { background: #923e34; color: white; }
+@media (max-width: 640px) {
+    form { grid-template-columns: 1fr; }
+    section { padding: 16px; }
+    header span { letter-spacing: 1px; }
+}
+details { margin-bottom: 18px; padding: 15px 22px; border-radius: 12px; background: #f4e7c9; }
+summary { font-weight: 650; cursor: pointer; }
+#estado { text-align: center; color: #fff4da; }
+#reintentar { margin-top: 14px; background: #fae5b3; color: #263c37; }

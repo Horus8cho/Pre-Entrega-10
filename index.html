@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inventario del mercader</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <span>✦ &nbsp; MERCADO DE INCORDIA &nbsp; ✦</span>
+      <h1>Inventario del mercader</h1>
+      <p>Registrá tus objetos y calculá su valor en monedas de oro.</p>
+    </header>
+    <div role="status" id="estado">
+      <p id="cargando">Cargando inventario…</p>
+      <p id="error" hidden></p>
+      <button id="reintentar" hidden>Reintentar</button>
+    </div>
+    <div id="panel" hidden>
+    <section>
+      <h2>Nuevo objeto</h2>
+      <form id="formulario">
+        <label>Nombre
+          <input id="nombre" required maxlength="45" placeholder="Ej. Cristal de luna">
+        </label>
+        <label>Precio en oro
+          <input id="precio" type="number" required min="1" max="999999" step="1" placeholder="120">
+        </label>
+        <button type="submit">+ Agregar objeto</button>
+      </form>
+      <p id="mensaje" role="status">Ingresá un precio entero entre 1 y 999999.</p>
+    </section>
+    <details>
+      <summary>Catálogo del mercado · precios de referencia</summary>
+      <ul id="catalogo"></ul>
+    </details>
+    <section>
+      <div class="encabezado">
+        <h2>Existencias</h2>
+        <strong id="total"></strong>
+      </div>
+      <input id="buscar" type="search" aria-label="Buscar por nombre" placeholder="Buscar por nombre · Esc para limpiar">
+      <ul id="lista"></ul>
+    </section>
+    </div>
+  </main>
+</body>
+</html>
